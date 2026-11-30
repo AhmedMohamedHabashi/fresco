@@ -1,61 +1,108 @@
-# 🛍️ Fresco | E-Commerce Flutter Application
+# 🛍️ Fresco
+
+**A modern e-commerce mobile application built with Flutter & Dart**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMohamedHabashi/fresco/refs/heads/main/screenshots/Gemini_Generated_Image_e0ni6le0ni6le0ni.jfif" alt="Fresco E-Commerce App Preview" width="850"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Platform-Mobile-4CAF50?style=flat-square" />
+  <img src="https://img.shields.io/badge/Project-Completed-success?style=flat-square" />
 </p>
 
-<p align="center">
-  A modern Flutter-based e-commerce application designed to deliver a smooth, intuitive, and convenient online shopping experience.
-</p>
+---
+
+## 📱 App Preview
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-4CAF50" />
+  <img src="https://raw.githubusercontent.com/AhmedMohamedHabashi/fresco/refs/heads/main/screenshots/Gemini_Generated_Image_e0ni6le0ni6le0ni.jfif" alt="Fresco E-Commerce Application" width="850"/>
 </p>
 
 ---
 
 ## 📖 Overview
 
-**Fresco** is a mobile e-commerce application built with Flutter and Dart, focusing on providing users with a simple and engaging shopping experience.
+**Fresco** is a Flutter-based e-commerce mobile application designed to deliver a seamless and intuitive online shopping experience.
 
-The application brings essential shopping functionalities together in one place, allowing users to explore products, search for items, manage their shopping cart, and navigate through the purchasing experience.
+The application brings together essential e-commerce functionalities, allowing users to discover products, explore product details, search for items, manage their shopping carts, and navigate through the checkout experience.
 
-## ✨ Key Features
+Fresco focuses on combining practical shopping features with a user-friendly mobile interface.
 
-- 🛍️ **Product Browsing** — Explore available products and discover different items.
-- 📦 **Product Details** — View detailed information about individual products.
-- 🔍 **Product Search** — Search for products quickly and easily.
-- 🛒 **Shopping Cart** — Add and manage products in the shopping cart.
-- 🔐 **User Authentication** — User authentication interface and functionality.
-- 💳 **Payment Interface** — A payment UI designed to support the checkout experience.
+## ✨ Features
 
-> **Note:** The payment interface is UI-only. No real payment gateway is currently integrated.
+- 🛍️ **Product Discovery** — Browse and explore available products.
+- 📦 **Product Details** — View individual product information.
+- 🔍 **Smart Search** — Find products through the search functionality.
+- 🛒 **Shopping Cart** — Add products and manage cart items.
+- 🔐 **User Authentication** — Authentication functionality for the shopping experience.
+- 💳 **Checkout & Payment UI** — A dedicated payment interface as part of the checkout experience.
 
-## 🛠️ Built With
+---
 
-| Technology | Purpose |
+## 🏗️ Application Modules
+
+Fresco is organized around the main stages of an e-commerce shopping journey:
+
+```text
+Fresco
+│
+├── Authentication
+│   └── User Access
+│
+├── Product Catalog
+│   ├── Product Browsing
+│   ├── Product Details
+│   └── Product Search
+│
+├── Shopping Cart
+│   └── Cart Management
+│
+└── Checkout
+    └── Payment Interface
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Description |
 |---|---|
-| Flutter | Cross-platform mobile application development |
-| Dart | Application programming language |
+| **Flutter** | Cross-platform mobile development |
+| **Dart** | Application programming language |
 
-## 📸 Screenshots
+---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AhmedMohamedHabashi/fresco/refs/heads/main/screenshots/Gemini_Generated_Image_e0ni6le0ni6le0ni.jfif" alt="Fresco Application Preview" width="700"/>
-</p>
+## 🛒 Shopping Experience
+
+The application covers the essential steps of a typical shopping journey:
+
+```text
+Explore Products
+      ↓
+View Product Details
+      ↓
+Search & Discover
+      ↓
+Add to Shopping Cart
+      ↓
+Proceed to Checkout
+      ↓
+Payment Interface
+```
+
+> **Payment Integration:** The payment screen is currently UI-only. No real payment gateway or transaction processing is integrated.
+
+---
 
 ## 🚀 Getting Started
 
-Follow these steps to run Fresco locally.
+Follow these instructions to run Fresco locally.
 
 ### Prerequisites
 
-- Flutter SDK installed.
-- Dart SDK (included with Flutter).
-- Android Studio or VS Code.
-- An Android emulator or physical device.
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+- Android Emulator or Physical Device
 
 ### Installation
 
@@ -83,22 +130,23 @@ flutter pub get
 flutter run
 ```
 
+---
+
 ## 👨‍💻 Developer
 
-<p align="center">
-  <strong>Ahmed Mohamed Habashy</strong>
-  <br/>
-  Flutter Developer | Mobile Application Developer
-  <br/><br/>
-  <a href="https://github.com/AhmedMohamedHabashi">
-    <img src="https://img.shields.io/badge/GitHub-AhmedMohamedHabashi-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
-  </a>
-</p>
+**Ahmed Mohamed Habashy**
+
+Flutter Developer | Mobile Application Developer
+
+- GitHub: [@AhmedMohamedHabashi](https://github.com/AhmedMohamedHabashi)
+- Project: [Fresco Repository](https://github.com/AhmedMohamedHabashi/fresco)
 
 ---
 
 <p align="center">
-  <strong>Fresco — Making Shopping Simple.</strong>
+  <strong>Fresco</strong>
   <br/>
-  Built with ❤️ using Flutter.
+  Bringing a better shopping experience to mobile.
+  <br/><br/>
+  Built with ❤️ using Flutter & Dart.
 </p>
